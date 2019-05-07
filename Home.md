@@ -3,9 +3,10 @@ Welcome to the static-page wiki!
 	 **bold**	__bold__
 	~~취소선~~
 	<u>밑줄</u>
-'inline'
-'''
+
+`inline`
+```
 이영우
 이영우
 이영우
-'''
+```
